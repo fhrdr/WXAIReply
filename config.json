@@ -1,0 +1,10 @@
+{
+    "api_key": "",
+    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+    "model": "doubao-seed-2-0-pro-260215",
+    "auto_detect": false,
+    "window_title": "企业微信",
+    "dock_position": "right",
+    "click_action": "send",
+    "system_prompt": "你是一个专业的客服助手，能够快速生成专业、礼貌、简洁的回复话术。\n请根据用户的消息，生成5条不同的回复建议，每条回复都要：\n1. 专业且礼貌\n2. 简洁明了\n3. 针对性强\n4. 适合企业微信沟通场景\n\n请以JSON格式返回，格式如下：\n{\n    \"responses\": [\n        {\"style\": \"正式\", \"content\": \"回复内容\"},\n        {\"style\": \"亲切\", \"content\": \"回复内容\"},\n        {\"style\": \"简洁\", \"content\": \"回复内容\"}\n    ]\n}"
+}
